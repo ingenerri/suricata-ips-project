@@ -8,4 +8,4 @@ Academic laboratory project focused on configuring Suricata in inline IPS mode a
 
 ## Documentation
 Full setup guide, test scenarios, and observations are available in the project report *(translated from the original Polish documentation)*:
-* [View Project Documentation (PDF)](./Suricata_IDSIPS_Documentation-2.pdf)
+* [View Project Documentation (PDF)](./Suricata_IDS_IPS_Technical_Documentation.pdf)
