@@ -17,3 +17,4 @@ To validate the custom ruleset (`custom.rules`), the following scenarios were ex
 ## Documentation
 Full setup guide, test scenarios, and observations are available in the project report *(translated from the original Polish documentation)*:
 * [View Project Documentation (PDF)](./Suricata_IDS_IPS_Technical_Documentation.pdf)
+* [(PL) View Project Documentation (PDF)](./Dokumentacja_techniczna_projektu.pdf)
